@@ -1,0 +1,112 @@
+html, body ,.body{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+body {
+    height: 100%;
+    box-sizing: border-box;
+    background-image: linear-gradient(45deg, #FFB7B2, #FFDAC1, #E2F0CB, #B5EAD7, #C7CEEA, #D5AAFF, #FFC6FF);
+}
+
+.body {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.title {
+    display: flex;
+    box-sizing: border-box;
+    height: 10%;
+    width: 100%;
+    padding: 0%;
+    background-color: rgba(255, 255, 255, 0.3);
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 3%;
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    color: #555555;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.calculatingMachine {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90%; /* 계산기 위치가 화면 중앙에 가도록 높이 추가 */
+}
+
+.calculatingMachineBody {
+    width: 350px;
+    height: 550px;
+    padding: 25px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.6); 
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05), 
+                0 5px 15px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-sizing: border-box;
+}
+
+.display {
+    background-color: rgba(255, 255, 255, 0.7);
+    color: #4a4a4a;
+    font-family: monospace;
+    font-size: 2.2rem;
+    font-weight: bold;
+    text-align: right;
+    padding: 20px;
+    height: 80px;
+    border-radius: 18px;
+    box-sizing: border-box;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.03);
+}
+
+.btn-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    height: 100%;
+}
+
+button {
+    font-size: 1.3rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    color: #555555;
+    position: relative;
+    transition: all 0.05s ease;
+}
+button:active {
+    transform: translateY(6px); 
+    box-shadow: 0 0px 0 transparent, 0 1px 3px rgba(0, 0, 0, 0.1) !important; 
+}
+
+button:nth-child(-n+4) {
+    background: linear-gradient(135deg, #ffb3ba, #ffc6ff);
+    box-shadow: 0 6px 0 #e09ba2, 0 8px 12px rgba(255, 179, 186, 0.3);
+}
+
+button:nth-child(n+5):nth-child(-n+8) {
+    background: linear-gradient(135deg, #ffffba, #bffcc6);
+    box-shadow: 0 6px 0 #dede9b, 0 8px 12px rgba(191, 252, 198, 0.3);
+}
+
+button:nth-child(n+9):nth-child(-n+12) {
+    background: linear-gradient(135deg, #bffcc6, #c5f1ff);
+    box-shadow: 0 6px 0 #a2d6a9, 0 8px 12px rgba(197, 241, 255, 0.3);
+}
+
+button:nth-child(n+13):nth-child(-n+16) {
+    background: linear-gradient(135deg, #c5f1ff, #e8d7ff);
+    box-shadow: 0 6px 0 #a9cee0, 0 8px 12px rgba(232, 215, 255, 0.3);
+}
